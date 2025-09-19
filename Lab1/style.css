@@ -1,0 +1,16 @@
+body {
+    font-family: sans-serif;
+    margin: auto;
+}
+h1 {
+    font-weight: bold;
+}
+p {
+    font-size: 10;
+}
+li {
+    word-spacing: 5;
+}
+footer {
+    align-content: center;
+}
